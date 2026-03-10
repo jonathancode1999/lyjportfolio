@@ -1,1 +1,1 @@
-window.LYJ = { whatsappNumber: "5491164642779" };
+window.LYJ = { whatsappNumber: "5491168246964" };
